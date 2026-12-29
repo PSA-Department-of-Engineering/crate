@@ -1,0 +1,19 @@
+name: Publish engineering book
+
+on:
+  push:
+    branches: [main]
+    paths:
+      - 'docs/**'
+      - '.github/workflows/documentation.yml'
+  workflow_dispatch:
+
+jobs:
+  publish:
+    uses: PSA-Department-of-Engineering/ci/.github/workflows/publish-documentation.yml@main
+    permissions:
+      contents: read
+      packages: write
+    with:
+      app-name: crate
+      docs-origin: https://docs.chaos-architect.dev

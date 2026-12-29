@@ -11,4 +11,4 @@ images:
         tag: latest
     docs:
         repository: ghcr.io/psa-department-of-engineering/crate-docs
-        tag: latest
+        tag: docs-current
